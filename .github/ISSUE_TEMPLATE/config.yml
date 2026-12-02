@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: https://github.com/kici-studio/job-nightshift/security/advisories/new
+    about: Report security and privacy problems privately, not as an issue.

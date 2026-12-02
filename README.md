@@ -100,6 +100,8 @@ The left column describes what such services state on their own pages as of Nove
 
 ## Quick start (outline)
 
+The code is moving in from a private setup step by step, so there is nothing to install yet. Watch the repository to follow along. Once it lands, setup will look like this:
+
 1. Install from this repository (plugin install for Claude Code is planned as one option).
 2. Run the setup skill: it checks your machine, suggests settings and walks you through your answer whitelist.
 3. Load the browser extension and install its native helper.

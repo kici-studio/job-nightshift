@@ -1,0 +1,35 @@
+name: Site adapter request
+description: A job site's form is not filled correctly.
+labels: [site-adapter]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the page's **structure**, not its contents. Do not paste the job link if it is personalised, and do not include your answers.
+  - type: input
+    id: family
+    attributes:
+      label: Site family
+      placeholder: Workday, iCIMS, Greenhouse, company-built, ...
+    validations:
+      required: true
+  - type: textarea
+    id: field
+    attributes:
+      label: Which field fails and how
+      placeholder: "Country dropdown: the option is highlighted but the page still shows 'Select one'"
+    validations:
+      required: true
+  - type: textarea
+    id: structure
+    attributes:
+      label: Page structure
+      description: Element types, nesting, iframes, Shadow DOM, attributes such as role or aria-*. Values replaced with samples.
+      render: html
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: No personal data or personalised links above.
+          required: true

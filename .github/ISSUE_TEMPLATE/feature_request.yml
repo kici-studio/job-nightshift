@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest a change.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: What is slow, missing or risky today?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope check
+      options:
+        - label: This does not involve solving or bypassing CAPTCHAs or bot checks, creating accounts for the user, or messaging people in the user's name.
+          required: true
