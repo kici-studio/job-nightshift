@@ -82,18 +82,7 @@ For each job it reads the job description's keywords and picks the closest lines
 
 ## How a night runs
 
-```mermaid
-flowchart LR
-    S[Search lane<br/>find and screen roles]:::agent --> M[Match resume]:::agent
-    M --> A[Apply lane<br/>fill and check forms]:::agent
-    A --> P[Morning review page]:::you
-    P -->|your decisions| A
-    A --> R[Receipts]:::agent
-    classDef agent fill:#2a78d6,stroke:#1d5aa6,color:#ffffff
-    classDef you fill:#d9692a,stroke:#b3541f,color:#ffffff
-```
-
-<sub>Blue: the agent. Orange: you.</sub>
+<p align="center"><img src="assets/night-flow.svg" alt="How a night runs: search lane, match resume, apply lane, then your morning review page; your decisions go back to the apply lane, which saves receipts" width="100%"></p>
 
 Architecture and safety docs arrive with the code.
 
