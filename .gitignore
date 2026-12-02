@@ -1,0 +1,11 @@
+# Personal data never belongs in this repository
+data/
+*.env
+.env*
+*.pdf
+*.docx
+
+# Local tooling
+.DS_Store
+__pycache__/
+.mcpb-cache/

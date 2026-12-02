@@ -1,0 +1,15 @@
+{
+  "name": "kici-studio",
+  "description": "Plugins from kici-studio",
+  "owner": {
+    "name": "kici-studio",
+    "url": "https://github.com/kici-studio"
+  },
+  "plugins": [
+    {
+      "name": "job-nightshift",
+      "source": "./",
+      "description": "Overnight job-application agent with morning approval"
+    }
+  ]
+}

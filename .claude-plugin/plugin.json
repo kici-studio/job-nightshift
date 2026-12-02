@@ -1,0 +1,66 @@
+{
+  "name": "job-nightshift",
+  "displayName": "Job Nightshift",
+  "description": "Applies while you sleep, never makes things up. You approve over coffee.",
+  "author": {
+    "name": "kici-studio",
+    "url": "https://github.com/kici-studio"
+  },
+  "homepage": "https://github.com/kici-studio/job-nightshift",
+  "repository": "https://github.com/kici-studio/job-nightshift",
+  "license": "MIT",
+  "keywords": ["job-search", "automation", "opt", "resume", "claude-code"],
+  "userConfig": {
+    "data_dir": {
+      "type": "directory",
+      "title": "Data folder",
+      "description": "Folder for your resumes, whitelist answers and application records. It stays on your machine and is never part of the plugin.",
+      "required": true
+    },
+    "email_code_source": {
+      "type": "string",
+      "title": "Email verification codes",
+      "description": "How the agent reads a site's verification email. It only opens the newest message from that site within 15 minutes.",
+      "options": ["off", "browser-mailbox", "gmail-api", "outlook-api"],
+      "default": "off"
+    },
+    "sms_code_source": {
+      "type": "string",
+      "title": "SMS verification codes",
+      "description": "How the agent gets SMS codes. See the README for what each option can see. CAPTCHA is always left to you.",
+      "options": ["off", "macos-autofill", "shortcut-file", "messages-db"],
+      "default": "off"
+    },
+    "login_autofill_extension": {
+      "type": "boolean",
+      "title": "Login autofill extension",
+      "description": "Use the bundled Chrome extension to fill job-site logins.",
+      "default": false
+    },
+    "popup": {
+      "type": "boolean",
+      "title": "Pop-up alerts (macOS)",
+      "description": "Show a macOS alert when something needs you. Skipped on other systems.",
+      "default": false
+    },
+    "resource_guard": {
+      "type": "boolean",
+      "title": "Resource guard",
+      "description": "Pause work when the machine is under memory pressure.",
+      "default": false
+    },
+    "max_job_tabs": {
+      "type": "number",
+      "title": "Browser tab limit",
+      "description": "Most job tabs open at once. Applies only when the resource guard is on.",
+      "min": 1,
+      "max": 30
+    },
+    "grok_delegation": {
+      "type": "boolean",
+      "title": "Delegate batch work to Cursor Grok",
+      "description": "Hand bounded batch tasks to Cursor's Grok agent to save tokens.",
+      "default": false
+    }
+  }
+}

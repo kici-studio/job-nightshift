@@ -1,0 +1,36 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Privacy scan (built-in patterns)
+        run: python3 -I scripts/privacy_scan.py --all
+
+      - name: Secret scan
+        run: |
+          curl -sSL https://github.com/gitleaks/gitleaks/releases/download/v8.18.4/gitleaks_8.18.4_linux_x64.tar.gz | tar -xz gitleaks
+          ./gitleaks detect --source . --redact --verbose
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # Not --strict: version is left out on purpose so each commit is a release,
+      # and strict mode turns that warning into a failure.
+      - name: Validate plugin
+        run: |
+          npm install -g @anthropic-ai/claude-code@2.1.292
+          claude plugin validate .

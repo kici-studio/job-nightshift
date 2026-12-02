@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-label="One night: the agent checks the machine, searches, applies and checks forms overnight; in the morning you review one page; during the day the agent submits what you approved while you handle codes in one pass">
+<style>
+  :root{--bg:#ffffff;--ink:#14161c;--muted:#5b6170;--agent:#2a78d6;--me:#d9692a;--line:#e3e5ea}
+  @media (prefers-color-scheme:dark){:root{--bg:#0d1117;--ink:#e6edf3;--muted:#9aa4b2;--agent:#6ea6f0;--me:#f0995a;--line:#30363d}}
+  text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  .bg{fill:var(--bg)} .t{fill:var(--ink)} .m{fill:var(--muted)}
+  .step{opacity:.25;animation-duration:12s;animation-iteration-count:infinite;animation-timing-function:linear}
+  .s1{animation-name:a1}.s2{animation-name:a2}.s3{animation-name:a3}.s4{animation-name:a4}.s5{animation-name:a5}.s6{animation-name:a6}
+  @keyframes a1{0%{opacity:.25}2%,96%{opacity:1}100%{opacity:.25}}
+  @keyframes a2{0%,14%{opacity:.25}16%,96%{opacity:1}100%{opacity:.25}}
+  @keyframes a3{0%,28%{opacity:.25}30%,96%{opacity:1}100%{opacity:.25}}
+  @keyframes a4{0%,42%{opacity:.25}44%,96%{opacity:1}100%{opacity:.25}}
+  @keyframes a5{0%,58%{opacity:.25}60%,96%{opacity:1}100%{opacity:.25}}
+  @keyframes a6{0%,74%{opacity:.25}76%,96%{opacity:1}100%{opacity:.25}}
+  .fill{animation:fill 12s linear infinite}
+  @keyframes fill{0%{width:0}80%,96%{width:880px}100%{width:0}}
+  @media (prefers-reduced-motion:reduce){.step,.fill{animation:none;opacity:1}.fill{width:880px}}
+</style>
+<defs>
+  <linearGradient id="sky" x1="0" x2="1"><stop offset="0" stop-color="#0e1430"/><stop offset=".55" stop-color="#2c2c58"/><stop offset=".8" stop-color="#d9906a"/><stop offset="1" stop-color="#f6c27a"/></linearGradient>
+  <clipPath id="clip"><rect x="40" y="28" width="880" height="14" rx="7"/></clipPath>
+</defs>
+<rect class="bg" width="960" height="300" rx="16"/>
+<rect x="40" y="28" width="880" height="14" rx="7" fill="url(#sky)" opacity=".25"/>
+<g clip-path="url(#clip)"><rect class="fill" x="40" y="28" width="0" height="14" fill="url(#sky)"/></g>
+<text class="m" x="40" y="62" font-size="12">23:00</text>
+<text class="m" x="330" y="62" font-size="12" text-anchor="middle">night</text>
+<text class="m" x="700" y="62" font-size="12" text-anchor="middle">morning</text>
+<text class="m" x="880" y="62" font-size="12" text-anchor="middle">day</text>
+<line x1="40" y1="150" x2="920" y2="150" stroke="var(--line)" stroke-width="2"/>
+
+<g class="step s1"><circle cx="80" cy="150" r="20" fill="var(--agent)"/><text x="80" y="155" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text class="t" x="80" y="196" font-size="14" font-weight="700" text-anchor="middle">Evening check</text><text class="m" x="80" y="214" font-size="12" text-anchor="middle">machine ready,</text><text class="m" x="80" y="230" font-size="12" text-anchor="middle">rules frozen</text></g>
+
+<g class="step s2"><circle cx="230" cy="150" r="20" fill="var(--agent)"/><text x="230" y="155" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text class="t" x="230" y="196" font-size="14" font-weight="700" text-anchor="middle">Search</text><text class="m" x="230" y="214" font-size="12" text-anchor="middle">screen roles,</text><text class="m" x="230" y="230" font-size="12" text-anchor="middle">pick a resume</text></g>
+
+<g class="step s3"><circle cx="380" cy="150" r="20" fill="var(--agent)"/><text x="380" y="155" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text class="t" x="380" y="196" font-size="14" font-weight="700" text-anchor="middle">Apply</text><text class="m" x="380" y="214" font-size="12" text-anchor="middle">fill forms from</text><text class="m" x="380" y="230" font-size="12" text-anchor="middle">approved answers</text>
+<text x="380" y="110" font-size="11" font-weight="600" fill="var(--me)" text-anchor="middle">new question → you</text></g>
+
+<g class="step s4"><circle cx="530" cy="150" r="20" fill="var(--agent)"/><text x="530" y="155" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text class="t" x="530" y="196" font-size="14" font-weight="700" text-anchor="middle">Check</text><text class="m" x="530" y="214" font-size="12" text-anchor="middle">only roles that</text><text class="m" x="530" y="230" font-size="12" text-anchor="middle">pass every check</text>
+<text x="530" y="110" font-size="11" font-weight="600" fill="var(--me)" text-anchor="middle">CAPTCHA, account → you</text></g>
+
+<g class="step s5"><circle cx="700" cy="150" r="22" fill="var(--me)"/><text x="700" y="155" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text class="t" x="700" y="196" font-size="14" font-weight="700" text-anchor="middle">You review one page</text><text class="m" x="700" y="214" font-size="12" text-anchor="middle">approve or hold,</text><text class="m" x="700" y="230" font-size="12" text-anchor="middle">tens of minutes</text></g>
+
+<g class="step s6"><circle cx="870" cy="150" r="20" fill="var(--agent)"/><text x="870" y="155" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text class="t" x="870" y="196" font-size="14" font-weight="700" text-anchor="middle">Agent submits</text><text class="m" x="870" y="214" font-size="12" text-anchor="middle">what you approved;</text><text class="m" x="870" y="230" font-size="12" text-anchor="middle">you enter codes</text></g>
+
+<circle cx="330" cy="272" r="6" fill="var(--agent)"/><text class="m" x="342" y="276" font-size="12">the agent</text>
+<circle cx="440" cy="272" r="6" fill="var(--me)"/><text class="m" x="452" y="276" font-size="12">you</text>
+<text class="m" x="520" y="276" font-size="12">· sample times; your schedule may differ</text>
+</svg>
